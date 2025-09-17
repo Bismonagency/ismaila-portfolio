@@ -1,5 +1,5 @@
 :root {
-    --primary-color: #3498db;
+    --primary-color: #00A86B;
     --secondary-color: #2ecc71;
     --text-color: #333;
     --text-color-light: #777;
@@ -13,7 +13,7 @@
 }
 
 [data-theme="dark"] {
-    --primary-color: #3498db;
+    --primary-color: #00A86B;
     --secondary-color: #2ecc71;
     --text-color: #f0f0f0;
     --text-color-light: #b0b0b0;
